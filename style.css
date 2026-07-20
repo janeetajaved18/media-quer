@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color:darkcyan;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+.card {
+    background-color:palevioletred;
+    width: 400px;
+    padding: 40px;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.profile {
+    font-size: 100px;
+}
+
+.info h1 {
+    font-size: 35px;
+}
+
+.info p {
+    margin: 10px 0;
+    border: solid black;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* Media Query */
+@media (max-width: 500px) {
+
+    body {
+        background-color:blue;
+    }
+
+    .card {
+        width: 90%;
+        flex-direction: column;
+        text-align: center;
+    }
+}
